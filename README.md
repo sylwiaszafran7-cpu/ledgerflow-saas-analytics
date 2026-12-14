@@ -2,6 +2,7 @@
 
 **Author:** Sylwia Szafran | **Stack:** Python (Pandas, NumPy), SQL (Google BigQuery), Tableau Public  
 **Domain:** B2B SaaS Financial & Product Analytics  
+**Live Dashboard (Tableau Public):** [View Interactive Dashboard](https://public.tableau.com/app/profile/sylwia.szafran/viz/LedgerFlowB2BSaaSRevenueRetentionARAnalytics/Dashboard1?publish=yes)
 
 ---
 
