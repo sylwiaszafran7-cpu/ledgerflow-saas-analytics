@@ -1,0 +1,601 @@
+customer_id,company_name,segment,country,billing_currency,acquisition_channel,signup_date
+LF-10001,Acme_Corp_1,SMB,CA,CAD,Product-Led,2024-04-16
+LF-10002,Acme_Corp_2,SMB,US,USD,Partner Referral,2025-10-25
+LF-10003,Acme_Corp_3,Mid-Market,US,USD,Paid LinkedIn,2024-07-10
+LF-10004,Acme_Corp_4,SMB,US,USD,Outbound Sales,2024-02-28
+LF-10005,Acme_Corp_5,SMB,US,USD,Paid LinkedIn,2025-07-16
+LF-10006,Acme_Corp_6,Mid-Market,US,USD,Outbound Sales,2024-06-15
+LF-10007,Acme_Corp_7,SMB,US,USD,Paid LinkedIn,2024-12-05
+LF-10008,Acme_Corp_8,SMB,NL,EUR,Paid LinkedIn,2025-07-15
+LF-10009,Acme_Corp_9,SMB,CA,CAD,Outbound Sales,2025-07-09
+LF-10010,Acme_Corp_10,SMB,UK,GBP,Organic Search,2024-09-08
+LF-10011,Acme_Corp_11,SMB,UK,GBP,Paid LinkedIn,2024-08-04
+LF-10012,Acme_Corp_12,SMB,US,USD,Organic Search,2025-06-04
+LF-10013,Acme_Corp_13,Mid-Market,DE,EUR,Partner Referral,2024-10-15
+LF-10014,Acme_Corp_14,SMB,NL,EUR,Product-Led,2024-02-02
+LF-10015,Acme_Corp_15,SMB,US,USD,Partner Referral,2025-04-06
+LF-10016,Acme_Corp_16,SMB,UK,GBP,Outbound Sales,2024-01-15
+LF-10017,Acme_Corp_17,SMB,DE,EUR,Product-Led,2025-07-17
+LF-10018,Acme_Corp_18,SMB,PL,PLN,Product-Led,2024-02-05
+LF-10019,Acme_Corp_19,SMB,NL,EUR,Organic Search,2025-07-10
+LF-10020,Acme_Corp_20,SMB,NL,EUR,Outbound Sales,2025-10-01
+LF-10021,Acme_Corp_21,SMB,DE,EUR,Paid LinkedIn,2025-09-24
+LF-10022,Acme_Corp_22,SMB,UK,GBP,Partner Referral,2024-08-12
+LF-10023,Acme_Corp_23,SMB,UK,GBP,Organic Search,2025-11-22
+LF-10024,Acme_Corp_24,SMB,DE,EUR,Organic Search,2025-01-21
+LF-10025,Acme_Corp_25,Enterprise,US,USD,Organic Search,2024-08-12
+LF-10026,Acme_Corp_26,Enterprise,US,USD,Partner Referral,2025-03-14
+LF-10027,Acme_Corp_27,SMB,CA,CAD,Organic Search,2025-05-25
+LF-10028,Acme_Corp_28,Mid-Market,US,USD,Outbound Sales,2025-02-06
+LF-10029,Acme_Corp_29,SMB,DE,EUR,Outbound Sales,2025-10-01
+LF-10030,Acme_Corp_30,SMB,UK,GBP,Partner Referral,2024-10-24
+LF-10031,Acme_Corp_31,SMB,US,USD,Paid LinkedIn,2024-10-30
+LF-10032,Acme_Corp_32,SMB,DE,EUR,Partner Referral,2024-07-26
+LF-10033,Acme_Corp_33,Mid-Market,CA,CAD,Paid LinkedIn,2025-02-23
+LF-10034,Acme_Corp_34,Enterprise,US,USD,Outbound Sales,2024-12-03
+LF-10035,Acme_Corp_35,Mid-Market,US,USD,Paid LinkedIn,2024-10-03
+LF-10036,Acme_Corp_36,SMB,UK,GBP,Product-Led,2025-04-14
+LF-10037,Acme_Corp_37,SMB,DE,EUR,Product-Led,2025-04-25
+LF-10038,Acme_Corp_38,Mid-Market,US,USD,Paid LinkedIn,2024-06-20
+LF-10039,Acme_Corp_39,Mid-Market,CA,CAD,Organic Search,2024-12-14
+LF-10040,Acme_Corp_40,SMB,US,USD,Partner Referral,2024-06-09
+LF-10041,Acme_Corp_41,Mid-Market,UK,GBP,Outbound Sales,2025-09-17
+LF-10042,Acme_Corp_42,Mid-Market,US,USD,Product-Led,2024-09-02
+LF-10043,Acme_Corp_43,Mid-Market,US,USD,Product-Led,2024-02-05
+LF-10044,Acme_Corp_44,SMB,NL,EUR,Paid LinkedIn,2024-05-22
+LF-10045,Acme_Corp_45,SMB,US,USD,Product-Led,2024-07-08
+LF-10046,Acme_Corp_46,SMB,US,USD,Product-Led,2025-03-19
+LF-10047,Acme_Corp_47,Mid-Market,US,USD,Partner Referral,2024-12-15
+LF-10048,Acme_Corp_48,SMB,US,USD,Unknown / Direct,2025-10-18
+LF-10049,Acme_Corp_49,Enterprise,PL,PLN,Paid LinkedIn,2025-01-27
+LF-10050,Acme_Corp_50,SMB,UK,GBP,Organic Search,2025-07-13
+LF-10051,Acme_Corp_51,Mid-Market,UK,GBP,Partner Referral,2024-09-03
+LF-10052,Acme_Corp_52,SMB,US,USD,Organic Search,2024-03-09
+LF-10053,Acme_Corp_53,SMB,PL,PLN,Paid LinkedIn,2024-12-06
+LF-10054,Acme_Corp_54,Mid-Market,DE,EUR,Outbound Sales,2024-06-28
+LF-10055,Acme_Corp_55,Mid-Market,US,USD,Outbound Sales,2024-12-01
+LF-10056,Acme_Corp_56,Enterprise,UK,GBP,Partner Referral,2025-11-20
+LF-10057,Acme_Corp_57,Enterprise,US,USD,Outbound Sales,2025-02-20
+LF-10058,Acme_Corp_58,SMB,US,USD,Organic Search,2024-02-04
+LF-10059,Acme_Corp_59,SMB,US,USD,Outbound Sales,2024-07-14
+LF-10060,Acme_Corp_60,Mid-Market,PL,PLN,Outbound Sales,2025-11-06
+LF-10061,Acme_Corp_61,Mid-Market,US,USD,Product-Led,2024-04-05
+LF-10062,Acme_Corp_62,SMB,US,USD,Paid LinkedIn,2024-03-02
+LF-10063,Acme_Corp_63,SMB,US,USD,Partner Referral,2024-08-20
+LF-10064,Acme_Corp_64,Enterprise,UK,GBP,Product-Led,2025-01-01
+LF-10065,Acme_Corp_65,SMB,CA,CAD,Organic Search,2024-05-23
+LF-10066,Acme_Corp_66,Enterprise,US,USD,Product-Led,2024-06-11
+LF-10067,Acme_Corp_67,Mid-Market,DE,EUR,Product-Led,2024-09-09
+LF-10068,Acme_Corp_68,SMB,UK,GBP,Partner Referral,2025-02-25
+LF-10069,Acme_Corp_69,SMB,NL,EUR,Paid LinkedIn,2024-10-27
+LF-10070,Acme_Corp_70,SMB,DE,EUR,Partner Referral,2025-06-14
+LF-10071,Acme_Corp_71,Mid-Market,PL,PLN,Organic Search,2024-12-26
+LF-10072,Acme_Corp_72,SMB,US,USD,Outbound Sales,2024-04-26
+LF-10073,Acme_Corp_73,SMB,NL,EUR,Partner Referral,2024-07-31
+LF-10074,Acme_Corp_74,SMB,US,USD,Organic Search,2024-10-31
+LF-10075,Acme_Corp_75,SMB,US,USD,Paid LinkedIn,2024-12-23
+LF-10076,Acme_Corp_76,Mid-Market,US,USD,Outbound Sales,2024-11-11
+LF-10077,Acme_Corp_77,SMB,US,USD,Organic Search,2024-07-19
+LF-10078,Acme_Corp_78,SMB,US,USD,Outbound Sales,2025-01-24
+LF-10079,Acme_Corp_79,SMB,NL,EUR,Product-Led,2024-09-07
+LF-10080,Acme_Corp_80,SMB,CA,CAD,Organic Search,2024-10-08
+LF-10081,Acme_Corp_81,SMB,US,USD,Product-Led,2025-01-19
+LF-10082,Acme_Corp_82,Mid-Market,CA,CAD,Product-Led,2025-03-12
+LF-10083,Acme_Corp_83,SMB,US,USD,Partner Referral,2024-01-01
+LF-10084,Acme_Corp_84,Mid-Market,US,USD,Outbound Sales,2024-04-04
+LF-10085,Acme_Corp_85,SMB,PL,PLN,Product-Led,2024-08-23
+LF-10086,Acme_Corp_86,SMB,US,USD,Product-Led,2024-08-16
+LF-10087,Acme_Corp_87,Mid-Market,CA,CAD,Outbound Sales,2024-11-01
+LF-10088,Acme_Corp_88,Mid-Market,UK,GBP,Paid LinkedIn,2025-04-25
+LF-10089,Acme_Corp_89,Mid-Market,UK,GBP,Outbound Sales,2025-02-04
+LF-10090,Acme_Corp_90,Mid-Market,US,USD,Partner Referral,2024-05-05
+LF-10091,Acme_Corp_91,SMB,UK,GBP,Paid LinkedIn,2025-01-08
+LF-10092,Acme_Corp_92,SMB,DE,EUR,Outbound Sales,2024-03-01
+LF-10093,Acme_Corp_93,SMB,US,USD,Product-Led,2025-05-27
+LF-10094,Acme_Corp_94,SMB,DE,EUR,Outbound Sales,2024-03-13
+LF-10095,Acme_Corp_95,Mid-Market,NL,EUR,Organic Search,2025-07-26
+LF-10096,Acme_Corp_96,SMB,US,USD,Outbound Sales,2025-09-30
+LF-10097,Acme_Corp_97,SMB,US,USD,Partner Referral,2024-01-07
+LF-10098,Acme_Corp_98,SMB,US,USD,Organic Search,2024-01-15
+LF-10099,Acme_Corp_99,Mid-Market,US,USD,Paid LinkedIn,2024-05-05
+LF-10100,Acme_Corp_100,SMB,DE,EUR,Paid LinkedIn,2024-05-25
+LF-10101,Acme_Corp_101,SMB,US,USD,Product-Led,2025-02-28
+LF-10102,Acme_Corp_102,SMB,CA,CAD,Organic Search,2025-01-11
+LF-10103,Acme_Corp_103,SMB,UK,GBP,Partner Referral,2024-12-15
+LF-10104,Acme_Corp_104,Mid-Market,US,USD,Product-Led,2025-06-26
+LF-10105,Acme_Corp_105,Enterprise,NL,EUR,Organic Search,2025-10-07
+LF-10106,Acme_Corp_106,Mid-Market,UK,GBP,Partner Referral,2024-01-26
+LF-10107,Acme_Corp_107,Mid-Market,US,USD,Organic Search,2025-06-15
+LF-10108,Acme_Corp_108,SMB,UK,GBP,Paid LinkedIn,2025-05-25
+LF-10109,Acme_Corp_109,SMB,UK,GBP,Paid LinkedIn,2025-10-11
+LF-10110,Acme_Corp_110,SMB,US,USD,Partner Referral,2025-07-03
+LF-10111,Acme_Corp_111,Enterprise,US,USD,Partner Referral,2025-01-10
+LF-10112,Acme_Corp_112,Mid-Market,UK,GBP,Partner Referral,2024-12-14
+LF-10113,Acme_Corp_113,SMB,PL,PLN,Outbound Sales,2025-01-13
+LF-10114,Acme_Corp_114,Mid-Market,UK,GBP,Partner Referral,2025-09-07
+LF-10115,Acme_Corp_115,SMB,US,USD,Outbound Sales,2025-05-17
+LF-10116,Acme_Corp_116,SMB,CA,CAD,Partner Referral,2025-01-25
+LF-10117,Acme_Corp_117,Mid-Market,UK,GBP,Partner Referral,2024-08-18
+LF-10118,Acme_Corp_118,SMB,DE,EUR,Paid LinkedIn,2024-09-10
+LF-10119,Acme_Corp_119,SMB,PL,PLN,Paid LinkedIn,2024-06-07
+LF-10120,Acme_Corp_120,SMB,UK,GBP,Paid LinkedIn,2024-11-19
+LF-10121,Acme_Corp_121,SMB,DE,EUR,Product-Led,2024-10-09
+LF-10122,Acme_Corp_122,SMB,US,USD,Partner Referral,2024-12-11
+LF-10123,Acme_Corp_123,Mid-Market,US,USD,Paid LinkedIn,2025-11-13
+LF-10124,Acme_Corp_124,SMB,DE,EUR,Outbound Sales,2025-08-26
+LF-10125,Acme_Corp_125,SMB,PL,PLN,Organic Search,2025-02-10
+LF-10126,Acme_Corp_126,SMB,NL,EUR,Partner Referral,2025-07-20
+LF-10127,Acme_Corp_127,SMB,PL,PLN,Outbound Sales,2024-04-26
+LF-10128,Acme_Corp_128,Enterprise,US,USD,Partner Referral,2024-07-28
+LF-10129,Acme_Corp_129,SMB,US,USD,Organic Search,2025-10-25
+LF-10130,Acme_Corp_130,SMB,UK,GBP,Outbound Sales,2025-10-23
+LF-10131,Acme_Corp_131,SMB,CA,CAD,Paid LinkedIn,2025-11-19
+LF-10132,Acme_Corp_132,SMB,UK,GBP,Partner Referral,2024-05-20
+LF-10133,Acme_Corp_133,SMB,US,USD,Partner Referral,2024-10-12
+LF-10134,Acme_Corp_134,SMB,UK,GBP,Outbound Sales,2024-04-22
+LF-10135,Acme_Corp_135,SMB,US,USD,Outbound Sales,2025-10-04
+LF-10136,Acme_Corp_136,SMB,US,USD,Product-Led,2024-06-26
+LF-10137,Acme_Corp_137,SMB,UK,GBP,Organic Search,2024-11-23
+LF-10138,Acme_Corp_138,SMB,US,USD,Partner Referral,2024-04-05
+LF-10139,Acme_Corp_139,SMB,US,USD,Unknown / Direct,2024-01-07
+LF-10140,Acme_Corp_140,SMB,UK,GBP,Outbound Sales,2025-11-30
+LF-10141,Acme_Corp_141,SMB,US,USD,Paid LinkedIn,2025-04-15
+LF-10142,Acme_Corp_142,SMB,NL,EUR,Outbound Sales,2025-05-14
+LF-10143,Acme_Corp_143,SMB,NL,EUR,Organic Search,2024-05-07
+LF-10144,Acme_Corp_144,Mid-Market,US,USD,Partner Referral,2024-07-19
+LF-10145,Acme_Corp_145,Mid-Market,DE,EUR,Product-Led,2024-05-25
+LF-10146,Acme_Corp_146,SMB,UK,GBP,Product-Led,2025-08-10
+LF-10147,Acme_Corp_147,Enterprise,NL,EUR,Outbound Sales,2024-06-16
+LF-10148,Acme_Corp_148,Enterprise,US,USD,Outbound Sales,2025-04-20
+LF-10149,Acme_Corp_149,SMB,US,USD,Outbound Sales,2025-01-05
+LF-10150,Acme_Corp_150,SMB,NL,EUR,Partner Referral,2024-07-05
+LF-10151,Acme_Corp_151,SMB,UK,GBP,Paid LinkedIn,2025-07-01
+LF-10152,Acme_Corp_152,Enterprise,US,USD,Outbound Sales,2024-07-19
+LF-10153,Acme_Corp_153,SMB,DE,EUR,Outbound Sales,2025-09-07
+LF-10154,Acme_Corp_154,SMB,CA,CAD,Outbound Sales,2024-04-11
+LF-10155,Acme_Corp_155,Enterprise,PL,PLN,Organic Search,2025-07-22
+LF-10156,Acme_Corp_156,Mid-Market,PL,PLN,Organic Search,2025-04-29
+LF-10157,Acme_Corp_157,SMB,DE,EUR,Outbound Sales,2024-10-14
+LF-10158,Acme_Corp_158,SMB,US,USD,Product-Led,2024-11-30
+LF-10159,Acme_Corp_159,SMB,PL,PLN,Paid LinkedIn,2024-08-10
+LF-10160,Acme_Corp_160,SMB,UK,GBP,Paid LinkedIn,2025-09-11
+LF-10161,Acme_Corp_161,SMB,US,USD,Organic Search,2024-02-08
+LF-10162,Acme_Corp_162,SMB,US,USD,Outbound Sales,2024-04-17
+LF-10163,Acme_Corp_163,SMB,NL,EUR,Outbound Sales,2024-05-20
+LF-10164,Acme_Corp_164,SMB,PL,PLN,Product-Led,2025-04-21
+LF-10165,Acme_Corp_165,SMB,US,USD,Paid LinkedIn,2024-12-24
+LF-10166,Acme_Corp_166,SMB,US,USD,Unknown / Direct,2024-11-19
+LF-10167,Acme_Corp_167,Enterprise,US,USD,Paid LinkedIn,2024-12-09
+LF-10168,Acme_Corp_168,SMB,US,USD,Partner Referral,2025-03-15
+LF-10169,Acme_Corp_169,SMB,US,USD,Product-Led,2025-07-28
+LF-10170,Acme_Corp_170,SMB,US,USD,Partner Referral,2025-05-20
+LF-10171,Acme_Corp_171,SMB,UK,GBP,Outbound Sales,2024-01-20
+LF-10172,Acme_Corp_172,SMB,CA,CAD,Partner Referral,2024-01-03
+LF-10173,Acme_Corp_173,SMB,UK,GBP,Partner Referral,2025-09-01
+LF-10174,Acme_Corp_174,Mid-Market,CA,CAD,Outbound Sales,2024-11-27
+LF-10175,Acme_Corp_175,SMB,US,USD,Partner Referral,2024-02-07
+LF-10176,Acme_Corp_176,SMB,DE,EUR,Outbound Sales,2025-08-15
+LF-10177,Acme_Corp_177,Mid-Market,US,USD,Partner Referral,2024-02-09
+LF-10178,Acme_Corp_178,Mid-Market,US,USD,Partner Referral,2025-07-24
+LF-10179,Acme_Corp_179,Enterprise,US,USD,Paid LinkedIn,2025-10-28
+LF-10180,Acme_Corp_180,SMB,PL,PLN,Unknown / Direct,2025-01-28
+LF-10181,Acme_Corp_181,SMB,PL,PLN,Outbound Sales,2025-06-07
+LF-10182,Acme_Corp_182,Mid-Market,US,USD,Product-Led,2025-11-30
+LF-10183,Acme_Corp_183,SMB,CA,CAD,Paid LinkedIn,2025-02-15
+LF-10184,Acme_Corp_184,SMB,PL,PLN,Partner Referral,2024-11-19
+LF-10185,Acme_Corp_185,SMB,US,USD,Partner Referral,2024-04-29
+LF-10186,Acme_Corp_186,SMB,DE,EUR,Unknown / Direct,2025-01-15
+LF-10187,Acme_Corp_187,SMB,UK,GBP,Outbound Sales,2025-04-03
+LF-10188,Acme_Corp_188,SMB,CA,CAD,Product-Led,2024-04-08
+LF-10189,Acme_Corp_189,SMB,PL,PLN,Paid LinkedIn,2025-11-17
+LF-10190,Acme_Corp_190,SMB,US,USD,Product-Led,2024-01-21
+LF-10191,Acme_Corp_191,Enterprise,US,USD,Outbound Sales,2025-06-10
+LF-10192,Acme_Corp_192,SMB,NL,EUR,Partner Referral,2024-07-26
+LF-10193,Acme_Corp_193,Mid-Market,PL,PLN,Outbound Sales,2025-11-16
+LF-10194,Acme_Corp_194,SMB,NL,EUR,Organic Search,2025-07-11
+LF-10195,Acme_Corp_195,Mid-Market,US,USD,Organic Search,2025-06-04
+LF-10196,Acme_Corp_196,SMB,US,USD,Product-Led,2024-03-04
+LF-10197,Acme_Corp_197,SMB,CA,CAD,Partner Referral,2024-06-14
+LF-10198,Acme_Corp_198,SMB,UK,GBP,Organic Search,2024-03-28
+LF-10199,Acme_Corp_199,SMB,DE,EUR,Organic Search,2025-10-21
+LF-10200,Acme_Corp_200,SMB,US,USD,Paid LinkedIn,2025-08-11
+LF-10201,Acme_Corp_201,SMB,DE,EUR,Outbound Sales,2024-05-22
+LF-10202,Acme_Corp_202,Enterprise,US,USD,Organic Search,2025-09-26
+LF-10203,Acme_Corp_203,Mid-Market,NL,EUR,Paid LinkedIn,2025-11-20
+LF-10204,Acme_Corp_204,SMB,NL,EUR,Outbound Sales,2025-01-24
+LF-10205,Acme_Corp_205,SMB,US,USD,Paid LinkedIn,2024-01-12
+LF-10206,Acme_Corp_206,Enterprise,US,USD,Product-Led,2025-09-22
+LF-10207,Acme_Corp_207,Mid-Market,US,USD,Organic Search,2024-12-17
+LF-10208,Acme_Corp_208,SMB,US,USD,Organic Search,2024-07-25
+LF-10209,Acme_Corp_209,SMB,PL,PLN,Paid LinkedIn,2025-05-30
+LF-10210,Acme_Corp_210,Mid-Market,UK,GBP,Outbound Sales,2025-02-23
+LF-10211,Acme_Corp_211,Enterprise,US,USD,Outbound Sales,2025-01-05
+LF-10212,Acme_Corp_212,Mid-Market,DE,EUR,Paid LinkedIn,2025-06-03
+LF-10213,Acme_Corp_213,Enterprise,US,USD,Paid LinkedIn,2025-07-06
+LF-10214,Acme_Corp_214,Mid-Market,US,USD,Partner Referral,2024-05-24
+LF-10215,Acme_Corp_215,SMB,UK,GBP,Paid LinkedIn,2025-04-04
+LF-10216,Acme_Corp_216,SMB,US,USD,Outbound Sales,2025-08-27
+LF-10217,Acme_Corp_217,SMB,CA,CAD,Paid LinkedIn,2024-11-08
+LF-10218,Acme_Corp_218,SMB,PL,PLN,Paid LinkedIn,2025-09-23
+LF-10219,Acme_Corp_219,SMB,US,USD,Outbound Sales,2024-11-29
+LF-10220,Acme_Corp_220,Mid-Market,US,USD,Product-Led,2025-04-29
+LF-10221,Acme_Corp_221,Mid-Market,US,USD,Partner Referral,2024-08-29
+LF-10222,Acme_Corp_222,Mid-Market,NL,EUR,Partner Referral,2024-08-10
+LF-10223,Acme_Corp_223,SMB,US,USD,Outbound Sales,2024-12-01
+LF-10224,Acme_Corp_224,SMB,DE,EUR,Product-Led,2024-12-17
+LF-10225,Acme_Corp_225,Enterprise,US,USD,Outbound Sales,2025-02-17
+LF-10226,Acme_Corp_226,Mid-Market,US,USD,Paid LinkedIn,2024-12-10
+LF-10227,Acme_Corp_227,SMB,DE,EUR,Paid LinkedIn,2025-08-24
+LF-10228,Acme_Corp_228,Mid-Market,CA,CAD,Product-Led,2025-08-07
+LF-10229,Acme_Corp_229,SMB,US,USD,Partner Referral,2025-09-05
+LF-10230,Acme_Corp_230,SMB,PL,PLN,Organic Search,2024-12-09
+LF-10231,Acme_Corp_231,SMB,US,USD,Organic Search,2025-08-27
+LF-10232,Acme_Corp_232,SMB,UK,GBP,Outbound Sales,2025-09-13
+LF-10233,Acme_Corp_233,Enterprise,PL,PLN,Product-Led,2025-09-20
+LF-10234,Acme_Corp_234,SMB,UK,GBP,Outbound Sales,2024-02-12
+LF-10235,Acme_Corp_235,SMB,NL,EUR,Paid LinkedIn,2024-04-26
+LF-10236,Acme_Corp_236,SMB,UK,GBP,Product-Led,2024-11-29
+LF-10237,Acme_Corp_237,Enterprise,UK,GBP,Outbound Sales,2025-10-09
+LF-10238,Acme_Corp_238,SMB,US,USD,Paid LinkedIn,2025-04-03
+LF-10239,Acme_Corp_239,SMB,UK,GBP,Paid LinkedIn,2024-10-24
+LF-10240,Acme_Corp_240,SMB,UK,GBP,Partner Referral,2025-07-12
+LF-10241,Acme_Corp_241,SMB,UK,GBP,Organic Search,2024-01-26
+LF-10242,Acme_Corp_242,Enterprise,PL,PLN,Outbound Sales,2024-02-18
+LF-10243,Acme_Corp_243,Mid-Market,DE,EUR,Partner Referral,2024-05-25
+LF-10244,Acme_Corp_244,SMB,DE,EUR,Unknown / Direct,2024-08-13
+LF-10245,Acme_Corp_245,Mid-Market,DE,EUR,Partner Referral,2024-06-08
+LF-10246,Acme_Corp_246,SMB,CA,CAD,Product-Led,2024-09-19
+LF-10247,Acme_Corp_247,Mid-Market,US,USD,Paid LinkedIn,2024-10-06
+LF-10248,Acme_Corp_248,Enterprise,PL,PLN,Product-Led,2024-02-05
+LF-10249,Acme_Corp_249,SMB,US,USD,Paid LinkedIn,2025-07-14
+LF-10250,Acme_Corp_250,SMB,UK,GBP,Outbound Sales,2024-08-17
+LF-10251,Acme_Corp_251,SMB,US,USD,Outbound Sales,2024-06-20
+LF-10252,Acme_Corp_252,SMB,UK,GBP,Paid LinkedIn,2025-03-17
+LF-10253,Acme_Corp_253,SMB,US,USD,Organic Search,2025-10-31
+LF-10254,Acme_Corp_254,Enterprise,UK,GBP,Unknown / Direct,2025-06-25
+LF-10255,Acme_Corp_255,Mid-Market,PL,PLN,Organic Search,2024-11-16
+LF-10256,Acme_Corp_256,Mid-Market,NL,EUR,Paid LinkedIn,2025-04-04
+LF-10257,Acme_Corp_257,SMB,US,USD,Outbound Sales,2024-12-06
+LF-10258,Acme_Corp_258,SMB,US,USD,Outbound Sales,2024-07-14
+LF-10259,Acme_Corp_259,Enterprise,NL,EUR,Paid LinkedIn,2025-05-04
+LF-10260,Acme_Corp_260,SMB,NL,EUR,Partner Referral,2025-10-31
+LF-10261,Acme_Corp_261,SMB,US,USD,Partner Referral,2024-05-09
+LF-10262,Acme_Corp_262,Mid-Market,US,USD,Paid LinkedIn,2024-10-15
+LF-10263,Acme_Corp_263,Mid-Market,US,USD,Organic Search,2025-04-27
+LF-10264,Acme_Corp_264,SMB,UK,GBP,Paid LinkedIn,2024-03-19
+LF-10265,Acme_Corp_265,SMB,UK,GBP,Paid LinkedIn,2025-06-26
+LF-10266,Acme_Corp_266,SMB,DE,EUR,Partner Referral,2024-02-29
+LF-10267,Acme_Corp_267,SMB,UK,GBP,Product-Led,2025-11-20
+LF-10268,Acme_Corp_268,SMB,US,USD,Partner Referral,2024-06-04
+LF-10269,Acme_Corp_269,Mid-Market,US,USD,Paid LinkedIn,2024-04-10
+LF-10270,Acme_Corp_270,SMB,US,USD,Product-Led,2025-09-19
+LF-10271,Acme_Corp_271,SMB,US,USD,Outbound Sales,2025-10-06
+LF-10272,Acme_Corp_272,SMB,DE,EUR,Product-Led,2025-02-26
+LF-10273,Acme_Corp_273,Enterprise,PL,PLN,Paid LinkedIn,2024-06-21
+LF-10274,Acme_Corp_274,SMB,US,USD,Outbound Sales,2025-09-20
+LF-10275,Acme_Corp_275,Mid-Market,PL,PLN,Product-Led,2025-03-11
+LF-10276,Acme_Corp_276,Enterprise,PL,PLN,Organic Search,2025-01-27
+LF-10277,Acme_Corp_277,Mid-Market,US,USD,Product-Led,2024-08-19
+LF-10278,Acme_Corp_278,SMB,US,USD,Partner Referral,2024-06-21
+LF-10279,Acme_Corp_279,SMB,US,USD,Partner Referral,2024-03-27
+LF-10280,Acme_Corp_280,SMB,UK,GBP,Outbound Sales,2024-08-19
+LF-10281,Acme_Corp_281,Enterprise,PL,PLN,Partner Referral,2025-07-16
+LF-10282,Acme_Corp_282,SMB,US,USD,Paid LinkedIn,2025-09-14
+LF-10283,Acme_Corp_283,Enterprise,DE,EUR,Paid LinkedIn,2025-07-14
+LF-10284,Acme_Corp_284,SMB,US,USD,Outbound Sales,2025-01-04
+LF-10285,Acme_Corp_285,Mid-Market,UK,GBP,Paid LinkedIn,2024-12-16
+LF-10286,Acme_Corp_286,SMB,US,USD,Partner Referral,2025-05-02
+LF-10287,Acme_Corp_287,SMB,NL,EUR,Partner Referral,2024-06-20
+LF-10288,Acme_Corp_288,Mid-Market,NL,EUR,Paid LinkedIn,2025-05-11
+LF-10289,Acme_Corp_289,SMB,PL,PLN,Paid LinkedIn,2024-12-25
+LF-10290,Acme_Corp_290,Mid-Market,US,USD,Outbound Sales,2025-04-10
+LF-10291,Acme_Corp_291,SMB,UK,GBP,Paid LinkedIn,2024-03-28
+LF-10292,Acme_Corp_292,SMB,US,USD,Product-Led,2024-01-19
+LF-10293,Acme_Corp_293,SMB,US,USD,Organic Search,2024-07-04
+LF-10294,Acme_Corp_294,SMB,NL,EUR,Organic Search,2025-05-05
+LF-10295,Acme_Corp_295,SMB,US,USD,Organic Search,2024-01-13
+LF-10296,Acme_Corp_296,SMB,DE,EUR,Organic Search,2024-01-14
+LF-10297,Acme_Corp_297,SMB,US,USD,Product-Led,2024-07-29
+LF-10298,Acme_Corp_298,Mid-Market,US,USD,Product-Led,2024-06-02
+LF-10299,Acme_Corp_299,SMB,US,USD,Organic Search,2024-07-06
+LF-10300,Acme_Corp_300,SMB,DE,EUR,Outbound Sales,2024-12-01
+LF-10301,Acme_Corp_301,Mid-Market,PL,PLN,Paid LinkedIn,2024-06-07
+LF-10302,Acme_Corp_302,SMB,US,USD,Outbound Sales,2025-06-25
+LF-10303,Acme_Corp_303,SMB,US,USD,Organic Search,2024-07-01
+LF-10304,Acme_Corp_304,SMB,DE,EUR,Product-Led,2024-04-27
+LF-10305,Acme_Corp_305,SMB,DE,EUR,Paid LinkedIn,2025-07-12
+LF-10306,Acme_Corp_306,SMB,US,USD,Unknown / Direct,2024-02-19
+LF-10307,Acme_Corp_307,Mid-Market,US,USD,Product-Led,2025-07-16
+LF-10308,Acme_Corp_308,SMB,US,USD,Product-Led,2024-02-18
+LF-10309,Acme_Corp_309,SMB,DE,EUR,Organic Search,2025-10-02
+LF-10310,Acme_Corp_310,SMB,US,USD,Paid LinkedIn,2025-07-22
+LF-10311,Acme_Corp_311,SMB,US,USD,Partner Referral,2024-08-07
+LF-10312,Acme_Corp_312,SMB,US,USD,Paid LinkedIn,2024-07-23
+LF-10313,Acme_Corp_313,Mid-Market,UK,GBP,Paid LinkedIn,2025-06-16
+LF-10314,Acme_Corp_314,SMB,DE,EUR,Paid LinkedIn,2024-07-21
+LF-10315,Acme_Corp_315,Mid-Market,PL,PLN,Organic Search,2024-05-21
+LF-10316,Acme_Corp_316,Mid-Market,US,USD,Partner Referral,2024-10-31
+LF-10317,Acme_Corp_317,SMB,US,USD,Paid LinkedIn,2025-09-20
+LF-10318,Acme_Corp_318,SMB,CA,CAD,Outbound Sales,2025-07-26
+LF-10319,Acme_Corp_319,SMB,DE,EUR,Outbound Sales,2025-05-08
+LF-10320,Acme_Corp_320,Mid-Market,DE,EUR,Partner Referral,2024-04-07
+LF-10321,Acme_Corp_321,SMB,PL,PLN,Partner Referral,2025-10-11
+LF-10322,Acme_Corp_322,SMB,US,USD,Outbound Sales,2025-06-15
+LF-10323,Acme_Corp_323,SMB,NL,EUR,Paid LinkedIn,2025-09-19
+LF-10324,Acme_Corp_324,Mid-Market,UK,GBP,Organic Search,2024-03-06
+LF-10325,Acme_Corp_325,SMB,PL,PLN,Paid LinkedIn,2025-11-09
+LF-10326,Acme_Corp_326,SMB,US,USD,Outbound Sales,2024-09-24
+LF-10327,Acme_Corp_327,SMB,US,USD,Outbound Sales,2025-07-12
+LF-10328,Acme_Corp_328,SMB,NL,EUR,Partner Referral,2024-09-15
+LF-10329,Acme_Corp_329,SMB,US,USD,Paid LinkedIn,2025-09-04
+LF-10330,Acme_Corp_330,Enterprise,NL,EUR,Paid LinkedIn,2025-10-10
+LF-10331,Acme_Corp_331,SMB,US,USD,Product-Led,2025-10-31
+LF-10332,Acme_Corp_332,Mid-Market,US,USD,Partner Referral,2025-06-20
+LF-10333,Acme_Corp_333,SMB,DE,EUR,Product-Led,2025-04-20
+LF-10334,Acme_Corp_334,Mid-Market,CA,CAD,Paid LinkedIn,2025-03-25
+LF-10335,Acme_Corp_335,Mid-Market,US,USD,Paid LinkedIn,2024-10-03
+LF-10336,Acme_Corp_336,SMB,US,USD,Outbound Sales,2024-12-03
+LF-10337,Acme_Corp_337,Mid-Market,PL,PLN,Paid LinkedIn,2024-10-15
+LF-10338,Acme_Corp_338,SMB,DE,EUR,Organic Search,2025-03-29
+LF-10339,Acme_Corp_339,SMB,US,USD,Organic Search,2025-03-17
+LF-10340,Acme_Corp_340,Mid-Market,US,USD,Paid LinkedIn,2025-10-15
+LF-10341,Acme_Corp_341,Mid-Market,US,USD,Partner Referral,2025-10-07
+LF-10342,Acme_Corp_342,SMB,US,USD,Paid LinkedIn,2024-05-21
+LF-10343,Acme_Corp_343,Mid-Market,UK,GBP,Outbound Sales,2024-10-07
+LF-10344,Acme_Corp_344,Enterprise,PL,PLN,Organic Search,2024-10-01
+LF-10345,Acme_Corp_345,SMB,DE,EUR,Paid LinkedIn,2025-09-24
+LF-10346,Acme_Corp_346,SMB,US,USD,Organic Search,2025-04-09
+LF-10347,Acme_Corp_347,SMB,UK,GBP,Organic Search,2024-11-29
+LF-10348,Acme_Corp_348,Mid-Market,DE,EUR,Organic Search,2025-09-13
+LF-10349,Acme_Corp_349,Mid-Market,US,USD,Partner Referral,2024-09-24
+LF-10350,Acme_Corp_350,Mid-Market,US,USD,Unknown / Direct,2025-11-14
+LF-10351,Acme_Corp_351,Mid-Market,US,USD,Organic Search,2025-04-24
+LF-10352,Acme_Corp_352,SMB,NL,EUR,Organic Search,2024-06-22
+LF-10353,Acme_Corp_353,Enterprise,US,USD,Product-Led,2025-05-19
+LF-10354,Acme_Corp_354,SMB,PL,PLN,Paid LinkedIn,2025-08-01
+LF-10355,Acme_Corp_355,SMB,DE,EUR,Unknown / Direct,2024-09-18
+LF-10356,Acme_Corp_356,Mid-Market,NL,EUR,Paid LinkedIn,2025-04-11
+LF-10357,Acme_Corp_357,Mid-Market,UK,GBP,Product-Led,2025-03-07
+LF-10358,Acme_Corp_358,Mid-Market,US,USD,Partner Referral,2024-05-15
+LF-10359,Acme_Corp_359,SMB,US,USD,Partner Referral,2025-09-09
+LF-10360,Acme_Corp_360,Mid-Market,US,USD,Product-Led,2025-06-12
+LF-10361,Acme_Corp_361,SMB,DE,EUR,Partner Referral,2025-10-20
+LF-10362,Acme_Corp_362,SMB,US,USD,Product-Led,2025-03-31
+LF-10363,Acme_Corp_363,Mid-Market,CA,CAD,Product-Led,2024-09-06
+LF-10364,Acme_Corp_364,SMB,US,USD,Paid LinkedIn,2025-11-19
+LF-10365,Acme_Corp_365,SMB,US,USD,Paid LinkedIn,2025-10-20
+LF-10366,Acme_Corp_366,SMB,DE,EUR,Unknown / Direct,2024-04-14
+LF-10367,Acme_Corp_367,Mid-Market,NL,EUR,Paid LinkedIn,2025-01-11
+LF-10368,Acme_Corp_368,SMB,PL,PLN,Outbound Sales,2024-12-15
+LF-10369,Acme_Corp_369,SMB,UK,GBP,Product-Led,2024-12-22
+LF-10370,Acme_Corp_370,Mid-Market,US,USD,Partner Referral,2024-10-03
+LF-10371,Acme_Corp_371,SMB,PL,PLN,Paid LinkedIn,2024-07-06
+LF-10372,Acme_Corp_372,Enterprise,US,USD,Partner Referral,2024-12-25
+LF-10373,Acme_Corp_373,Mid-Market,DE,EUR,Outbound Sales,2025-11-09
+LF-10374,Acme_Corp_374,Mid-Market,US,USD,Partner Referral,2024-05-27
+LF-10375,Acme_Corp_375,Mid-Market,US,USD,Partner Referral,2025-04-23
+LF-10376,Acme_Corp_376,Mid-Market,US,USD,Paid LinkedIn,2025-09-19
+LF-10377,Acme_Corp_377,Enterprise,US,USD,Partner Referral,2024-12-09
+LF-10378,Acme_Corp_378,SMB,NL,EUR,Partner Referral,2024-08-21
+LF-10379,Acme_Corp_379,SMB,US,USD,Outbound Sales,2025-04-29
+LF-10380,Acme_Corp_380,Mid-Market,DE,EUR,Organic Search,2024-07-19
+LF-10381,Acme_Corp_381,SMB,CA,CAD,Paid LinkedIn,2024-10-04
+LF-10382,Acme_Corp_382,SMB,US,USD,Partner Referral,2024-12-08
+LF-10383,Acme_Corp_383,SMB,UK,GBP,Paid LinkedIn,2025-01-17
+LF-10384,Acme_Corp_384,SMB,UK,GBP,Partner Referral,2025-09-28
+LF-10385,Acme_Corp_385,Mid-Market,DE,EUR,Organic Search,2024-04-13
+LF-10386,Acme_Corp_386,SMB,NL,EUR,Paid LinkedIn,2025-09-04
+LF-10387,Acme_Corp_387,SMB,US,USD,Paid LinkedIn,2025-07-12
+LF-10388,Acme_Corp_388,SMB,US,USD,Paid LinkedIn,2024-07-02
+LF-10389,Acme_Corp_389,Enterprise,UK,GBP,Paid LinkedIn,2025-09-11
+LF-10390,Acme_Corp_390,SMB,UK,GBP,Partner Referral,2024-08-03
+LF-10391,Acme_Corp_391,Mid-Market,CA,CAD,Paid LinkedIn,2024-03-22
+LF-10392,Acme_Corp_392,Enterprise,US,USD,Paid LinkedIn,2024-11-24
+LF-10393,Acme_Corp_393,SMB,US,USD,Partner Referral,2025-07-28
+LF-10394,Acme_Corp_394,Enterprise,US,USD,Product-Led,2025-04-24
+LF-10395,Acme_Corp_395,SMB,DE,EUR,Paid LinkedIn,2024-10-03
+LF-10396,Acme_Corp_396,Enterprise,US,USD,Outbound Sales,2024-01-19
+LF-10397,Acme_Corp_397,SMB,DE,EUR,Product-Led,2024-01-25
+LF-10398,Acme_Corp_398,Mid-Market,DE,EUR,Organic Search,2024-05-06
+LF-10399,Acme_Corp_399,SMB,US,USD,Paid LinkedIn,2025-01-18
+LF-10400,Acme_Corp_400,SMB,PL,PLN,Outbound Sales,2025-11-15
+LF-10401,Acme_Corp_401,Mid-Market,DE,EUR,Outbound Sales,2025-10-18
+LF-10402,Acme_Corp_402,SMB,US,USD,Paid LinkedIn,2024-04-20
+LF-10403,Acme_Corp_403,SMB,US,USD,Product-Led,2025-09-21
+LF-10404,Acme_Corp_404,SMB,US,USD,Product-Led,2025-02-06
+LF-10405,Acme_Corp_405,Mid-Market,NL,EUR,Outbound Sales,2024-03-14
+LF-10406,Acme_Corp_406,SMB,UK,GBP,Paid LinkedIn,2024-02-22
+LF-10407,Acme_Corp_407,SMB,US,USD,Partner Referral,2024-12-19
+LF-10408,Acme_Corp_408,SMB,PL,PLN,Organic Search,2024-04-05
+LF-10409,Acme_Corp_409,SMB,US,USD,Paid LinkedIn,2024-06-05
+LF-10410,Acme_Corp_410,Mid-Market,US,USD,Outbound Sales,2025-09-03
+LF-10411,Acme_Corp_411,SMB,CA,CAD,Organic Search,2025-02-24
+LF-10412,Acme_Corp_412,Mid-Market,DE,EUR,Product-Led,2024-06-23
+LF-10413,Acme_Corp_413,Mid-Market,CA,CAD,Organic Search,2025-03-06
+LF-10414,Acme_Corp_414,Mid-Market,US,USD,Paid LinkedIn,2024-04-10
+LF-10415,Acme_Corp_415,Mid-Market,PL,PLN,Organic Search,2025-03-30
+LF-10416,Acme_Corp_416,Mid-Market,US,USD,Partner Referral,2024-06-14
+LF-10417,Acme_Corp_417,Mid-Market,US,USD,Paid LinkedIn,2024-09-19
+LF-10418,Acme_Corp_418,SMB,DE,EUR,Organic Search,2025-03-13
+LF-10419,Acme_Corp_419,SMB,US,USD,Unknown / Direct,2025-10-11
+LF-10420,Acme_Corp_420,SMB,US,USD,Outbound Sales,2025-02-01
+LF-10421,Acme_Corp_421,SMB,NL,EUR,Product-Led,2025-06-19
+LF-10422,Acme_Corp_422,Mid-Market,US,USD,Organic Search,2024-06-04
+LF-10423,Acme_Corp_423,SMB,PL,PLN,Product-Led,2025-11-04
+LF-10424,Acme_Corp_424,Mid-Market,UK,GBP,Paid LinkedIn,2025-09-29
+LF-10425,Acme_Corp_425,Mid-Market,CA,CAD,Partner Referral,2025-09-14
+LF-10426,Acme_Corp_426,Mid-Market,PL,PLN,Product-Led,2025-03-31
+LF-10427,Acme_Corp_427,SMB,US,USD,Product-Led,2025-02-15
+LF-10428,Acme_Corp_428,Enterprise,CA,CAD,Paid LinkedIn,2025-10-06
+LF-10429,Acme_Corp_429,SMB,US,USD,Outbound Sales,2025-05-06
+LF-10430,Acme_Corp_430,SMB,CA,CAD,Paid LinkedIn,2025-03-31
+LF-10431,Acme_Corp_431,SMB,NL,EUR,Paid LinkedIn,2024-08-03
+LF-10432,Acme_Corp_432,Mid-Market,CA,CAD,Paid LinkedIn,2025-08-18
+LF-10433,Acme_Corp_433,SMB,PL,PLN,Outbound Sales,2025-07-26
+LF-10434,Acme_Corp_434,Mid-Market,UK,GBP,Product-Led,2024-10-28
+LF-10435,Acme_Corp_435,SMB,NL,EUR,Organic Search,2025-09-11
+LF-10436,Acme_Corp_436,SMB,DE,EUR,Paid LinkedIn,2025-11-11
+LF-10437,Acme_Corp_437,Enterprise,UK,GBP,Product-Led,2024-05-18
+LF-10438,Acme_Corp_438,Mid-Market,CA,CAD,Paid LinkedIn,2024-09-16
+LF-10439,Acme_Corp_439,Enterprise,UK,GBP,Outbound Sales,2025-03-25
+LF-10440,Acme_Corp_440,Mid-Market,US,USD,Organic Search,2025-03-02
+LF-10441,Acme_Corp_441,SMB,US,USD,Paid LinkedIn,2024-03-14
+LF-10442,Acme_Corp_442,Mid-Market,US,USD,Partner Referral,2024-11-17
+LF-10443,Acme_Corp_443,Mid-Market,US,USD,Partner Referral,2024-09-21
+LF-10444,Acme_Corp_444,SMB,DE,EUR,Product-Led,2025-02-07
+LF-10445,Acme_Corp_445,SMB,US,USD,Outbound Sales,2024-01-17
+LF-10446,Acme_Corp_446,SMB,PL,PLN,Outbound Sales,2024-02-27
+LF-10447,Acme_Corp_447,SMB,US,USD,Organic Search,2024-07-11
+LF-10448,Acme_Corp_448,SMB,DE,EUR,Partner Referral,2025-10-22
+LF-10449,Acme_Corp_449,SMB,NL,EUR,Product-Led,2024-06-02
+LF-10450,Acme_Corp_450,SMB,US,USD,Unknown / Direct,2024-08-08
+LF-10451,Acme_Corp_451,Mid-Market,US,USD,Partner Referral,2024-09-27
+LF-10452,Acme_Corp_452,Mid-Market,US,USD,Outbound Sales,2025-06-19
+LF-10453,Acme_Corp_453,SMB,US,USD,Product-Led,2025-08-03
+LF-10454,Acme_Corp_454,SMB,US,USD,Unknown / Direct,2025-10-11
+LF-10455,Acme_Corp_455,Mid-Market,CA,CAD,Partner Referral,2024-02-07
+LF-10456,Acme_Corp_456,SMB,US,USD,Partner Referral,2025-06-20
+LF-10457,Acme_Corp_457,Enterprise,US,USD,Product-Led,2025-06-11
+LF-10458,Acme_Corp_458,SMB,PL,PLN,Partner Referral,2024-02-01
+LF-10459,Acme_Corp_459,Mid-Market,UK,GBP,Paid LinkedIn,2025-07-13
+LF-10460,Acme_Corp_460,Mid-Market,DE,EUR,Paid LinkedIn,2025-07-16
+LF-10461,Acme_Corp_461,SMB,US,USD,Organic Search,2024-07-16
+LF-10462,Acme_Corp_462,SMB,US,USD,Product-Led,2025-11-11
+LF-10463,Acme_Corp_463,SMB,US,USD,Paid LinkedIn,2025-07-14
+LF-10464,Acme_Corp_464,SMB,UK,GBP,Paid LinkedIn,2024-04-09
+LF-10465,Acme_Corp_465,SMB,DE,EUR,Outbound Sales,2024-09-26
+LF-10466,Acme_Corp_466,Mid-Market,UK,GBP,Partner Referral,2024-06-16
+LF-10467,Acme_Corp_467,SMB,CA,CAD,Partner Referral,2025-04-27
+LF-10468,Acme_Corp_468,SMB,US,USD,Outbound Sales,2024-05-30
+LF-10469,Acme_Corp_469,SMB,DE,EUR,Unknown / Direct,2025-03-26
+LF-10470,Acme_Corp_470,Mid-Market,US,USD,Paid LinkedIn,2024-04-22
+LF-10471,Acme_Corp_471,Mid-Market,US,USD,Paid LinkedIn,2025-07-22
+LF-10472,Acme_Corp_472,SMB,US,USD,Product-Led,2024-01-19
+LF-10473,Acme_Corp_473,SMB,CA,CAD,Partner Referral,2024-03-24
+LF-10474,Acme_Corp_474,SMB,CA,CAD,Organic Search,2024-12-26
+LF-10475,Acme_Corp_475,Enterprise,US,USD,Product-Led,2025-07-23
+LF-10476,Acme_Corp_476,SMB,US,USD,Paid LinkedIn,2025-11-19
+LF-10477,Acme_Corp_477,SMB,DE,EUR,Paid LinkedIn,2025-05-28
+LF-10478,Acme_Corp_478,SMB,US,USD,Paid LinkedIn,2025-05-09
+LF-10479,Acme_Corp_479,Mid-Market,DE,EUR,Product-Led,2025-02-17
+LF-10480,Acme_Corp_480,SMB,DE,EUR,Unknown / Direct,2025-04-25
+LF-10481,Acme_Corp_481,SMB,US,USD,Product-Led,2024-09-22
+LF-10482,Acme_Corp_482,SMB,UK,GBP,Organic Search,2025-09-01
+LF-10483,Acme_Corp_483,SMB,CA,CAD,Paid LinkedIn,2024-05-16
+LF-10484,Acme_Corp_484,Mid-Market,DE,EUR,Organic Search,2024-09-18
+LF-10485,Acme_Corp_485,Mid-Market,US,USD,Paid LinkedIn,2025-02-12
+LF-10486,Acme_Corp_486,SMB,CA,CAD,Organic Search,2024-02-12
+LF-10487,Acme_Corp_487,Mid-Market,PL,PLN,Paid LinkedIn,2024-04-20
+LF-10488,Acme_Corp_488,SMB,US,USD,Partner Referral,2024-10-22
+LF-10489,Acme_Corp_489,Mid-Market,US,USD,Outbound Sales,2024-10-30
+LF-10490,Acme_Corp_490,SMB,PL,PLN,Outbound Sales,2025-01-21
+LF-10491,Acme_Corp_491,SMB,PL,PLN,Product-Led,2024-03-13
+LF-10492,Acme_Corp_492,SMB,NL,EUR,Outbound Sales,2025-10-10
+LF-10493,Acme_Corp_493,SMB,DE,EUR,Paid LinkedIn,2025-11-10
+LF-10494,Acme_Corp_494,SMB,UK,GBP,Partner Referral,2025-05-26
+LF-10495,Acme_Corp_495,SMB,UK,GBP,Paid LinkedIn,2024-03-28
+LF-10496,Acme_Corp_496,SMB,US,USD,Product-Led,2025-09-05
+LF-10497,Acme_Corp_497,Mid-Market,NL,EUR,Unknown / Direct,2025-09-12
+LF-10498,Acme_Corp_498,Enterprise,US,USD,Organic Search,2025-06-18
+LF-10499,Acme_Corp_499,Mid-Market,US,USD,Product-Led,2025-06-27
+LF-10500,Acme_Corp_500,Enterprise,NL,EUR,Product-Led,2024-07-31
+LF-10501,Acme_Corp_501,SMB,NL,EUR,Organic Search,2025-03-01
+LF-10502,Acme_Corp_502,SMB,US,USD,Product-Led,2024-08-26
+LF-10503,Acme_Corp_503,SMB,US,USD,Product-Led,2024-09-03
+LF-10504,Acme_Corp_504,SMB,US,USD,Partner Referral,2025-09-29
+LF-10505,Acme_Corp_505,Mid-Market,UK,GBP,Organic Search,2025-11-04
+LF-10506,Acme_Corp_506,SMB,US,USD,Paid LinkedIn,2024-04-27
+LF-10507,Acme_Corp_507,Mid-Market,NL,EUR,Outbound Sales,2024-07-13
+LF-10508,Acme_Corp_508,SMB,UK,GBP,Product-Led,2024-04-02
+LF-10509,Acme_Corp_509,SMB,CA,CAD,Product-Led,2024-01-17
+LF-10510,Acme_Corp_510,SMB,US,USD,Organic Search,2025-07-27
+LF-10511,Acme_Corp_511,Mid-Market,US,USD,Organic Search,2025-01-14
+LF-10512,Acme_Corp_512,SMB,NL,EUR,Partner Referral,2025-02-28
+LF-10513,Acme_Corp_513,SMB,PL,PLN,Partner Referral,2025-03-04
+LF-10514,Acme_Corp_514,Mid-Market,US,USD,Outbound Sales,2025-01-18
+LF-10515,Acme_Corp_515,SMB,UK,GBP,Paid LinkedIn,2024-10-18
+LF-10516,Acme_Corp_516,SMB,CA,CAD,Product-Led,2025-06-15
+LF-10517,Acme_Corp_517,SMB,US,USD,Paid LinkedIn,2024-02-28
+LF-10518,Acme_Corp_518,Mid-Market,US,USD,Unknown / Direct,2024-08-22
+LF-10519,Acme_Corp_519,Mid-Market,PL,PLN,Organic Search,2024-02-17
+LF-10520,Acme_Corp_520,SMB,US,USD,Outbound Sales,2025-04-24
+LF-10521,Acme_Corp_521,Mid-Market,US,USD,Organic Search,2024-04-01
+LF-10522,Acme_Corp_522,SMB,DE,EUR,Outbound Sales,2025-07-29
+LF-10523,Acme_Corp_523,SMB,UK,GBP,Partner Referral,2024-09-25
+LF-10524,Acme_Corp_524,SMB,US,USD,Paid LinkedIn,2025-08-28
+LF-10525,Acme_Corp_525,SMB,US,USD,Outbound Sales,2025-01-05
+LF-10526,Acme_Corp_526,SMB,UK,GBP,Partner Referral,2024-07-13
+LF-10527,Acme_Corp_527,SMB,DE,EUR,Product-Led,2025-08-08
+LF-10528,Acme_Corp_528,SMB,US,USD,Paid LinkedIn,2024-12-05
+LF-10529,Acme_Corp_529,SMB,US,USD,Partner Referral,2025-08-30
+LF-10530,Acme_Corp_530,Mid-Market,US,USD,Partner Referral,2024-12-31
+LF-10531,Acme_Corp_531,Mid-Market,US,USD,Partner Referral,2024-09-20
+LF-10532,Acme_Corp_532,Mid-Market,NL,EUR,Product-Led,2024-03-31
+LF-10533,Acme_Corp_533,SMB,US,USD,Unknown / Direct,2025-04-03
+LF-10534,Acme_Corp_534,SMB,US,USD,Outbound Sales,2025-08-20
+LF-10535,Acme_Corp_535,SMB,US,USD,Product-Led,2025-05-29
+LF-10536,Acme_Corp_536,Enterprise,PL,PLN,Outbound Sales,2025-11-13
+LF-10537,Acme_Corp_537,SMB,NL,EUR,Outbound Sales,2025-09-13
+LF-10538,Acme_Corp_538,Enterprise,CA,CAD,Outbound Sales,2024-04-22
+LF-10539,Acme_Corp_539,SMB,DE,EUR,Outbound Sales,2025-07-20
+LF-10540,Acme_Corp_540,SMB,DE,EUR,Outbound Sales,2024-06-30
+LF-10541,Acme_Corp_541,SMB,US,USD,Outbound Sales,2025-02-09
+LF-10542,Acme_Corp_542,SMB,PL,PLN,Partner Referral,2025-01-09
+LF-10543,Acme_Corp_543,Enterprise,UK,GBP,Outbound Sales,2024-07-02
+LF-10544,Acme_Corp_544,SMB,NL,EUR,Partner Referral,2025-06-21
+LF-10545,Acme_Corp_545,SMB,US,USD,Paid LinkedIn,2025-10-01
+LF-10546,Acme_Corp_546,SMB,NL,EUR,Partner Referral,2024-08-26
+LF-10547,Acme_Corp_547,Enterprise,US,USD,Organic Search,2024-08-21
+LF-10548,Acme_Corp_548,Mid-Market,US,USD,Paid LinkedIn,2024-10-02
+LF-10549,Acme_Corp_549,Mid-Market,NL,EUR,Product-Led,2024-12-15
+LF-10550,Acme_Corp_550,SMB,US,USD,Outbound Sales,2024-10-02
+LF-10551,Acme_Corp_551,SMB,CA,CAD,Organic Search,2025-09-29
+LF-10552,Acme_Corp_552,Mid-Market,US,USD,Paid LinkedIn,2024-04-02
+LF-10553,Acme_Corp_553,SMB,CA,CAD,Paid LinkedIn,2024-03-26
+LF-10554,Acme_Corp_554,SMB,US,USD,Partner Referral,2025-10-03
+LF-10555,Acme_Corp_555,SMB,UK,GBP,Partner Referral,2024-08-25
+LF-10556,Acme_Corp_556,Mid-Market,US,USD,Organic Search,2025-05-04
+LF-10557,Acme_Corp_557,SMB,US,USD,Partner Referral,2025-06-13
+LF-10558,Acme_Corp_558,SMB,US,USD,Unknown / Direct,2025-06-08
+LF-10559,Acme_Corp_559,SMB,UK,GBP,Paid LinkedIn,2024-07-19
+LF-10560,Acme_Corp_560,Mid-Market,US,USD,Paid LinkedIn,2025-03-14
+LF-10561,Acme_Corp_561,Mid-Market,PL,PLN,Partner Referral,2025-01-24
+LF-10562,Acme_Corp_562,SMB,CA,CAD,Organic Search,2024-03-12
+LF-10563,Acme_Corp_563,Mid-Market,US,USD,Paid LinkedIn,2025-03-26
+LF-10564,Acme_Corp_564,Mid-Market,UK,GBP,Organic Search,2024-09-03
+LF-10565,Acme_Corp_565,Mid-Market,US,USD,Product-Led,2024-12-14
+LF-10566,Acme_Corp_566,SMB,NL,EUR,Paid LinkedIn,2025-05-01
+LF-10567,Acme_Corp_567,Mid-Market,DE,EUR,Paid LinkedIn,2024-12-02
+LF-10568,Acme_Corp_568,SMB,NL,EUR,Partner Referral,2024-04-18
+LF-10569,Acme_Corp_569,SMB,PL,PLN,Outbound Sales,2024-09-28
+LF-10570,Acme_Corp_570,Enterprise,US,USD,Outbound Sales,2024-08-25
+LF-10571,Acme_Corp_571,SMB,UK,GBP,Organic Search,2025-09-19
+LF-10572,Acme_Corp_572,Mid-Market,US,USD,Unknown / Direct,2024-11-03
+LF-10573,Acme_Corp_573,SMB,US,USD,Organic Search,2024-05-19
+LF-10574,Acme_Corp_574,Enterprise,DE,EUR,Outbound Sales,2024-04-16
+LF-10575,Acme_Corp_575,Mid-Market,US,USD,Outbound Sales,2025-02-27
+LF-10576,Acme_Corp_576,SMB,US,USD,Partner Referral,2025-01-05
+LF-10577,Acme_Corp_577,SMB,DE,EUR,Partner Referral,2024-09-29
+LF-10578,Acme_Corp_578,SMB,UK,GBP,Unknown / Direct,2024-08-05
+LF-10579,Acme_Corp_579,Mid-Market,DE,EUR,Paid LinkedIn,2024-09-03
+LF-10580,Acme_Corp_580,SMB,US,USD,Organic Search,2024-07-28
+LF-10581,Acme_Corp_581,Enterprise,US,USD,Paid LinkedIn,2024-05-16
+LF-10582,Acme_Corp_582,Enterprise,US,USD,Outbound Sales,2025-05-24
+LF-10583,Acme_Corp_583,SMB,US,USD,Outbound Sales,2024-07-13
+LF-10584,Acme_Corp_584,Mid-Market,US,USD,Outbound Sales,2025-11-17
+LF-10585,Acme_Corp_585,SMB,US,USD,Organic Search,2025-01-02
+LF-10586,Acme_Corp_586,Mid-Market,NL,EUR,Product-Led,2025-09-19
+LF-10587,Acme_Corp_587,SMB,US,USD,Organic Search,2024-10-28
+LF-10588,Acme_Corp_588,Enterprise,US,USD,Paid LinkedIn,2024-10-29
+LF-10589,Acme_Corp_589,SMB,DE,EUR,Outbound Sales,2025-07-05
+LF-10590,Acme_Corp_590,SMB,PL,PLN,Product-Led,2024-08-24
+LF-10591,Acme_Corp_591,SMB,US,USD,Organic Search,2025-05-28
+LF-10592,Acme_Corp_592,SMB,NL,EUR,Product-Led,2025-03-20
+LF-10593,Acme_Corp_593,Enterprise,US,USD,Outbound Sales,2025-05-09
+LF-10594,Acme_Corp_594,Mid-Market,UK,GBP,Product-Led,2025-07-05
+LF-10595,Acme_Corp_595,SMB,PL,PLN,Partner Referral,2024-07-27
+LF-10596,Acme_Corp_596,SMB,US,USD,Organic Search,2025-10-18
+LF-10597,Acme_Corp_597,SMB,US,USD,Product-Led,2025-10-16
+LF-10598,Acme_Corp_598,Enterprise,US,USD,Organic Search,2025-07-23
+LF-10599,Acme_Corp_599,SMB,US,USD,Outbound Sales,2025-07-24
+LF-10600,Acme_Corp_600,SMB,US,USD,Partner Referral,2025-02-02
